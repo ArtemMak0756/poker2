@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Poker Open Tour</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+
+    <a href="index.html" class="site-header__logo">
+      <span class="site-header__logo-title">Open Tour</span>
+      <span class="site-header__logo-subtitle">Global Series</span>
+    </a>
+
+    <nav class="site-header__nav">
+      <a href="index.html#about" class="site-header__nav-link">About</a>
+      <a href="index.html#schedule" class="site-header__nav-link">Schedule</a>
+      <a href="index.html#cities" class="site-header__nav-link">Cities</a>
+      <a href="index.html#faq" class="site-header__nav-link">FAQ</a>
+    </nav>
+
+    <button class="site-header__burger" id="burgerToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+<div class="site-header__mobile" id="mobilePanel">
+
+  <button class="site-header__close" id="burgerClose">
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="site-header__mobile-nav">
+    <a href="index.html#about" class="site-header__mobile-link">About</a>
+    <a href="index.html#schedule" class="site-header__mobile-link">Schedule</a>
+    <a href="index.html#cities" class="site-header__mobile-link">Cities</a>
+    <a href="index.html#faq" class="site-header__mobile-link">FAQ</a>
+  </nav>
+
+</div>
+
+<main>
+  <section class="policy">
+    <div class="policy__container">
+
+      <h1 class="policy__title">Tournament Poker Rules</h1>
+      <p class="policy__updated">Last updated: 2023</p>
+
+      <div class="policy__content">
+
+        <h2>COVID-19 related Tournament Poker Rules updates</h2>
+
+        <p>General Tournament rules for players actively participating in any Poker live tournament who test positive for COVID-19.</p>
+
+        <p>For Covid related issues players can reach out to us via ‘Poker Live Ask The Team’ Facebook Page, email at covid@Pokerlive.com or via the casino.</p>
+
+        <p>If the tournament has not started a full refund will be given.</p>
+
+        <p>If the tournament has started, before we are in the money and the player has a full starting stack or more, they will have their full buy in refunded and their chips removed from play.</p>
+
+        <p>If the tournament has started, before we are in the money, and the player has less than the starting stack, the player will be given a refund proportionate to the stacks size. e.g. Buy-in of €1,100 (€1,000 + €100) starting stack of 10,000.</p>
+
+        <p>Player has 5,000 in chips. Player will receive a refund of €600 (€500 for the value of the chips and €100 registration fee).</p>
+
+        <p>Player has 2,000 in chips. Player will receive a refund of €300 (€200 for the value of the chips and €100 registration fee).</p>
+
+        <p>In all refund cases the full registration fee will be refunded regardless of the % of stack remaining.</p>
+
+        <p>If the tournament has started and we are in the money, the players stack will remain in play and will be blinded out until eliminated, the player will receive the prize amount and position at the point of elimination. Tournament staff will endeavour to move the stack around where possible minimalizing any advantages/disadvantages to any one table or player. Please note this is a courtesy rule and may not be possible in all situations.</p>
+
+        <p>Once the tournament reaches the final table, if desired, the remaining players may approach the TD to reach out to the missing player to see if a different an agreement can be made. Poker will honour any agreement as long as all the players agree. We encourage any talks of this nature to take place with the Tournament Director and the Tournament Director will assist where possible.</p>
+
+        <p>These rules are a guideline, some local gaming regulations may mean we have to deviate from these rules. Please contact Poker if you have any questions on any specific region.</p>
+
+        <p>We reserve the right to ask for proof of a positive rapid antigen test result if you request to be refunded.</p>
+
+        <p>Poker Live tournaments are run in accordance with the Poker Tournament Directors Association Rules (TDA) and guidelines. Click here to read the full TDA rules.</p>
+
+        <p>The TDA rules shall be the prevailing version in the event of any discrepancy between the versions published on this web site regardless of language.</p>
+
+        <p>Please Note: deviation from or addition to the current TDA rules has been highlighted below (in bold). Please read carefully.</p>
+
+        <h2>Section: Seating, Breaking & Balancing Tables</h2>
+
+        <h3>Rule: Random Correct Seating</h3>
+        <p>Tournament and satellite seats will be randomly assigned. A player starting in the wrong seat with a correct chip stack will move to the correct seat with his or her current total chip stack.</p>
+
+        <h3>Rule: Number of Players at Final Table</h3>
+        <p>10-handed events seat 10, 9-handed and 8-handed events seat 9 and 7-handed and 6-handed events seat 7 at the final table. No final table should seat more than 10. This rule does not apply to heads-up events.</p>
+
+        <p><strong>Please Note: The following rules are unique to Poker Live events. Please read carefully.</strong></p>
+
+        <h2>Section: Warnings, Penalties, & Disqualification</h2>
+
+        <p><strong>A:</strong> Enforcement options include verbal warnings, one or more “missed hand” or “missed round” penalties, elimination, disqualification and exclusion from all Poker Live Events. For missed rounds, the offender will miss one hand for every player (including him or her) at the table when the penalty is given multiplied by the number of penalty rounds. Repeat infractions are subject to escalating penalties but may not always be imposed in a sequential order of severity. Players should know any actions worthy of a penalty may result in a wide range of discipline even for a first offense. Players away from the table or on penalty may be anted or blinded out of a tournament.</p>
+
+        <p><strong>B:</strong> A penalty may be invoked for etiquette violations (Rule 70), card exposure with action pending, throwing cards, violating one-player-to-a-hand, or similar incidents. Penalties will be given for soft play, abuse, disruptive behavior, or cheating. Checking the exclusive nuts when last to act on the river is not an automatic soft play violation; TD’s discretion applies based on the situation.</p>
+
+        <p><strong>C:</strong> Players on penalty must be away from the table. Cards are dealt to their seats, their blinds and antes are posted, their hands are killed after the initial deal, and if dealt the stud bring-in card they must post the bring-in.</p>
+
+        <p><strong>D:</strong> Chips of an eliminated player shall be removed from play and they will be eligible to receive prizemoney. Chips of a disqualified player shall be removed from play and they will be ineligible to receive prizemoney.</p>
+
+        <p><strong>E:</strong> Tournament Property – Poker Live Tournament chips have no cash value and are the exclusive property of Poker Live and may not be removed from the Tournament area(s) or the assigned event. Players found to be transferring chips from one event to another or from one player to another will be subject to penalties up to and including disqualification and exclusion from all Poker Live Events.</p>
+
+        <p><strong>F:</strong> Any individual who encounters inappropriate behaviour on the part of another individual should immediately contact the Tournament Staff. This shall include, but is not limited to, any player whose personal hygiene or health has become disruptive to the other players seated at their table. The determination as to whether an individual’s personal hygiene or health is disruptive to other players shall be determined by the Tournament Staff which may, in its discretion, implement sanctions upon any such player who refuses to remedy the situation in a manner satisfactory to Poker Live.</p>
+
+        <p><strong>G:</strong> Televised Feature Tables and Hole Cards – Players who enter a tournament that is a webcast or televised tournament, are required to cooperate with the filming personnel. This includes showing your hole cards to the card camera on the table. Failure to do so may result in a penalty.</p>
+
+        <h2>Poker Live: Additional Information</h2>
+
+        <h3>1: Electronic Devices and Communication – Further Guidance</h3>
+
+        <p>For the avoidance of doubt, the term Electronic Device includes, but is not limited to, the following devices, both known and unknown. Electronic Devices are not permitted to be placed on the playing surface, which includes any part of the poker table, at any time. Players are allowed to place items on the rail.</p>
+
+        <p>Phones, tablets and laptops - Players may use these devices (aside from taking calls) at the table, however not while in a hand.</p>
+
+        <p>Periscope, Twitch, etc. - The use of Apps or any other type of broadcast capability to broadcast the tournament while in play is not allowed.</p>
+
+        <p>There will be no electronic devices permitted on any Featured Televised Tables or Main Event Final Tables.</p>
+
+        <h3>2: Chopping Prizes (Deal Making)</h3>
+
+        <p>Deals will be allowed in all venues where it does not conflict with local gaming regulations. All deals will be reported to media.</p>
+
+        <h3>3: Right to Cancel any Event or Tournament</h3>
+
+        <p>Poker Live, together with the organising casino in which the Event will be held, reserve the right to cancel or alter any Event or Tournament at our sole and absolute discretion.</p>
+
+        <h3>4: Right to Cancel Tournament (Minimum Players)</h3>
+
+        <p>Poker Live, together with the organising casino in which the Event will be held, reserve the right to cancel any Tournament which does not have a minimum of 10 players entered by the start of said Tournament.</p>
+
+        <h3>5: Right to Cancel Guarantee</h3>
+
+        <p>Poker Live, together with the organising casino in which the Event will be held, reserve the right to cancel any Guaranteed Prize Pool where player attendance at the tournament is affected as a result of acts, events, omissions or accidents beyond the reasonable control of Poker Live such as acts of God, including but not limited to fire, flood, earthquake, windstorm or other natural disaster; war, threat of or preparation for war, terrorist attack, civil war, civil commotion or riots; voluntary or mandatory compliance with any law; accidental damage; adverse weather conditions.</p>
+
+        <h3>6: Deals on TV Final Tables</h3>
+
+        <p>When players ask to pause the clock to discuss a deal during the final table of an event, TV coverage will cut from live play to a short break…</p>
+
+        <ul>
+          <li>Any deal must be done at the final table and may be filmed.</li>
+          <li>Players cannot leave the table area except one assistant by phone or in person.</li>
+          <li>10% of remaining prize pool must stay in play.</li>
+          <li>Media will report full details of any deal.</li>
+          <li>Players have max 10 minutes to reach agreement.</li>
+        </ul>
+
+        <h3>7: Pace of Play</h3>
+        <p>Players are required to always maintain a reasonable pace of play. Slowing down the game may result in penalties. TD decision will be final.</p>
+
+        <h3>8: The Right to a Peaceful Game</h3>
+        <p>All players are entitled to play the game in a peaceful environment without being badgered by other players.</p>
+
+        <h3>9: GTO Solvers</h3>
+        <p>Players are not permitted to use at the table at any time game theory optimal (GTO) solver software, GTO charts, AI tools or any algorithmic software capable of giving an advantage in the Tournament.</p>
+
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+
+  <div class="site-footer__grid">
+
+    <div class="site-footer__section site-footer__section--links">
+      <h3 class="site-footer__title">About:</h3>
+      <ul class="site-footer__list">
+        <li><a href="security.html">Security & Integrity</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+        <li><a href="index.html#faq">FAQs</a></li>
+        <li><a href="rules.html">Tournament Rules</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__section site-footer__section--badges">
+      <div class="site-footer__badge-group">
+        <a href="https://www.nhfournier.es/en/" target="_blank">
+          <img src="./images/link3-1.png" alt="">
+        </a>
+      </div>
+
+      <div class="site-footer__icons">
+        <img src="./images/link2.png" alt="RG Check" />
+        <a href="https://responsiblegambling.org/for-industry/rg-check-accreditation/" target="_blank">
+          <img src="./images/link3.png" alt="Fournier" />
+        </a>
+      </div>
+    </div>
+
+    <div class="site-footer__section site-footer__section--legal">
+      <p class="site-footer__copy">
+        Copyright © 2025, Rational Intellectual Holdings Limited.
+        All rights reserved. Global Poker Tours Limited, Douglas Bay Complex,
+        King Edward Road, Onchan, Isle of Man IM3 1DZ.
+        <a href="https://www.begambleaware.org">www.begambleaware.org</a>
+      </p>
+
+      <p class="site-footer__policies">
+        <a href="cookie.html">Cookie Policy</a> |
+        <a href="#">Privacy Preferences</a>
+      </p>
+    </div>
+
+  </div>
+
+</footer>
+
+<div class="consent-bar" id="cookieBanner">
+  <div class="consent-bar__inner">
+
+    <div class="consent-bar__info">
+      <p class="consent-bar__text">
+        We use cookies to improve your browsing experience, analyze traffic, and
+        ensure essential site functionality. By staying on this website, you agree
+        to our use of cookies. <a href="cookie.html">Learn more</a>
+      </p>
+    </div>
+
+    <div class="consent-bar__actions">
+      <button class="consent-btn consent-btn--alt" id="cookieDecline">Essential Only</button>
+      <button class="consent-btn consent-btn--main" id="cookieAccept">Accept All</button>
+    </div>
+
+  </div>
+</div>
+<div class="verify-age" id="ageOverlay">
+  <div class="verify-age__modal">
+
+    <h2 class="verify-age__title">This website is for 21+ users only</h2>
+
+    <p class="verify-age__desc">
+      To continue, please confirm that you are at least 21 years old.
+    </p>
+
+    <div class="verify-age__actions">
+      <button class="verify-btn verify-btn--yes" id="ageConfirm">Yes, I am 21+</button>
+      <button class="verify-btn verify-btn--no" id="ageDecline">No, I am under 21</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

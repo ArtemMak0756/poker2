@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Poker Open Tour</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+
+    <a href="index.html" class="site-header__logo">
+      <span class="site-header__logo-title">Open Tour</span>
+      <span class="site-header__logo-subtitle">Global Series</span>
+    </a>
+
+    <nav class="site-header__nav">
+      <a href="#about" class="site-header__nav-link">About</a>
+      <a href="#schedule" class="site-header__nav-link">Schedule</a>
+      <a href="#cities" class="site-header__nav-link">Cities</a>
+      <a href="#faq" class="site-header__nav-link">FAQ</a>
+    </nav>
+
+    <button class="site-header__burger" id="burgerToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+<div class="site-header__mobile" id="mobilePanel">
+
+  <button class="site-header__close" id="burgerClose">
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="site-header__mobile-nav">
+    <a href="#about" class="site-header__mobile-link">About</a>
+    <a href="#schedule" class="site-header__mobile-link">Schedule</a>
+    <a href="#cities" class="site-header__mobile-link">Cities</a>
+    <a href="#faq" class="site-header__mobile-link">FAQ</a>
+  </nav>
+
+</div>
+
+<main>
+  <section class="main-hero">
+    <div class="main-hero__inner">
+
+      <div class="main-hero__media">
+        <div class="main-hero__glow"></div>
+        <img src="./images/hero-imge.png" alt="" class="main-hero__image">
+      </div>
+
+      <div class="main-hero__content">
+        <h1 class="main-hero__title">
+          Global Open Tour<br>Live Series 2025–2026
+        </h1>
+
+        <p class="main-hero__text">
+            A next-generation poker tournament featuring international tournaments, exclusive events, and a modern competitive format around the world.
+        </p>
+
+        <div class="main-hero__info">
+          <div class="main-hero__info-item">
+            <span class="main-hero__info-label">Next Event</span>
+            <span class="main-hero__info-value">Cannes · December 16</span>
+          </div>
+
+          <div class="main-hero__info-item">
+            <span class="main-hero__info-label">Tour Stops</span>
+            <span class="main-hero__info-value">6 confirmed</span>
+          </div>
+        </div>
+
+        <a href="#schedule" class="main-hero__btn">Explore Schedule</a>
+      </div>
+
+    </div>
+  </section>
+  <section class="info-section" id="about">
+    <div class="info-section__inner">
+
+      <header class="info-section__head">
+        <h2 class="info-section__title">Platform Overview</h2>
+        <p class="info-section__subtitle">
+          A streamlined hub for live tour coverage, destination insights,
+          structured event data and modern tools for navigating the global offline circuit.
+        </p>
+      </header>
+
+      <div class="info-section__grid">
+
+        <div class="info-card">
+          <div class="info-card__icon">📡</div>
+          <h3 class="info-card__title">Live Event Sync</h3>
+          <p class="info-card__text">
+            Verified schedules, formats and location data updated throughout the full tour cycle.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">🗺️</div>
+          <h3 class="info-card__title">Destination Guides</h3>
+          <p class="info-card__text">
+            City overviews, venue breakdowns and curated essentials to help visitors prepare.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card__icon">📊</div>
+          <h3 class="info-card__title">Structured Tour Data</h3>
+          <p class="info-card__text">
+            Clear summaries of key events, tournament categories and season-wide stats.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="info-section__panel">
+
+        <div class="info-panel">
+          <div class="info-panel__marker"></div>
+          <p class="info-panel__text">
+            This platform centralizes tour-related information for players, travelers and enthusiasts.
+            All published data is sourced from official announcements and verified updates.
+          </p>
+        </div>
+
+        <div class="info-panel">
+          <div class="info-panel__marker"></div>
+          <p class="info-panel__text">
+            The service operates independently and does not facilitate participation, gaming activities
+            or booking processes. Its objective is to provide accurate, organized and accessible coverage.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="events-section" id="schedule">
+    <div class="events-section__inner">
+      <header class="events-section__head">
+        <h2 class="events-section__title">Tour Schedule 2025–2026</h2>
+        <p class="events-section__subtitle">
+          A structured overview of confirmed tour stops, dates and destination insights for the upcoming live season.
+        </p>
+      </header>
+      <div class="events-section__layout">
+        <aside class="events-side">
+          <div class="events-side__box">
+            <span class="events-side__label">Season Status</span>
+            <span class="events-side__value">Active · 6 Major Stops</span>
+          </div>
+
+          <div class="events-side__box">
+            <span class="events-side__label">Next Destination</span>
+            <span class="events-side__value">Cannes · December 16</span>
+          </div>
+        </aside>
+        <div class="events-section__grid">
+          <article class="event-item">
+            <div class="event-item__media">
+              <img src="images/ept-image1.png" alt="" class="event-item__image">
+            </div>
+
+            <div class="event-item__body">
+              <div class="event-item__tag">Philadelphia</div>
+              <h3 class="event-item__title">Poker Open Philadelphia</h3>
+              <p class="event-item__date">April 21-27, 2025</p>
+              <a href="philadelphia.html" class="event-item__btn">More Info</a>
+            </div>
+          </article>
+
+          <article class="event-item">
+            <div class="event-item__media">
+              <img src="images/ept-image2.png" alt="" class="event-item__image">
+            </div>
+
+            <div class="event-item__body">
+              <div class="event-item__tag">Malaga</div>
+              <h3 class="event-item__title">Poker Open Malaga</h3>
+              <p class="event-item__date">June 16-22, 2025</p>
+              <a href="malaga.html" class="event-item__btn">More Info</a>
+            </div>
+          </article>
+
+          <article class="event-item">
+            <div class="event-item__media">
+              <img src="images/ept-image3.png" alt="" class="event-item__image">
+            </div>
+
+            <div class="event-item__body">
+              <div class="event-item__tag">Maryland</div>
+              <h3 class="event-item__title">Poker Open Maryland</h3>
+              <p class="event-item__date">October 19-26, 2025</p>
+              <a href="maryland.html" class="event-item__btn">More Info</a>
+            </div>
+          </article>
+
+          <article class="event-item">
+            <div class="event-item__media">
+              <img src="images/ept-image4.png" alt="" class="event-item__image">
+            </div>
+
+            <div class="event-item__body">
+              <div class="event-item__tag">Manchester</div>
+              <h3 class="event-item__title">Poker Open Manchester</h3>
+              <p class="event-item__date">October 20-26, 2025</p>
+              <a href="manchester.html" class="event-item__btn">More Info</a>
+            </div>
+          </article>
+
+          <article class="event-item">
+            <div class="event-item__media">
+              <img src="images/ept-image5.png" alt="" class="event-item__image">
+            </div>
+
+            <div class="event-item__body">
+              <div class="event-item__tag">Cannes</div>
+              <h3 class="event-item__title">Poker Open Cannes</h3>
+              <p class="event-item__date">December 16-21, 2025</p>
+              <a href="cannes.html" class="event-item__btn">More Info</a>
+            </div>
+          </article>
+
+          <article class="event-item">
+            <div class="event-item__media">
+              <img src="images/ept-image6.png" alt="" class="event-item__image">
+            </div>
+
+            <div class="event-item__body">
+              <div class="event-item__tag">Campione</div>
+              <h3 class="event-item__title">Poker Open Campione</h3>
+              <p class="event-item__date">January 23-February 1, 2026</p>
+              <a href="campione.html" class="event-item__btn">More Info</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="essentials">
+    <div class="essentials__inner">
+
+      <aside class="essentials__side">
+        <h2 class="essentials__title">Tour Essentials</h2>
+        <p class="essentials__subtitle">
+          Key elements that define the structure, atmosphere and experience of the modern live tour.
+        </p>
+
+        <div class="essentials__highlight">
+          <span class="essentials__highlight-label">Active Season</span>
+          <span class="essentials__highlight-value">2025–2026</span>
+        </div>
+      </aside>
+
+      <div class="essentials__content">
+
+        <div class="feature-item">
+          <div class="feature-item__marker"></div>
+          <div class="feature-item__body">
+            <h3 class="feature-item__title">Global Circuit</h3>
+            <p class="feature-item__text">
+              A structured worldwide tour featuring premium stops, curated venues
+              and internationally recognized formats.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__marker"></div>
+          <div class="feature-item__body">
+            <h3 class="feature-item__title">Iconic Destinations</h3>
+            <p class="feature-item__text">
+              Major locations across Europe provide unique cultural settings,
+              venue styles and seasonal tournament environments.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-item__marker"></div>
+          <div class="feature-item__body">
+            <h3 class="feature-item__title">Festival Structure</h3>
+            <p class="feature-item__text">
+              Multi-day schedules with diverse tournament categories, designed
+              to offer balanced competition for all levels.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <div class="essentials__article">
+      <p>
+        The live tour combines refined tournament frameworks with immersive
+        atmospheres, resulting in a standout experience for competitors and
+        audiences alike. Each destination contributes its own character and
+        style to the season.
+      </p>
+
+      <p>
+        Whether you're exploring new venues, participating in flagship events
+        or following the circuit’s progression, the tour provides a dynamic
+        mix of strategy, culture and live energy.
+      </p>
+    </div>
+  </section>
+  <section class="destinations" id="cities">
+    <div class="destinations__inner">
+
+      <header class="destinations__head">
+        <h2 class="destinations__title">Tour Destinations</h2>
+        <p class="destinations__subtitle">
+          A curated selection of iconic cities shaping the atmosphere and identity of the live tour season.
+        </p>
+      </header>
+
+      <div class="destinations__grid">
+
+        <div class="destinations__item destinations__item--large">
+          <div class="destinations__visual">
+            <img src="images/Malaga.png" alt="" class="destinations__image">
+          </div>
+          <span class="destinations__badge">Malaga</span>
+        </div>
+
+        <div class="destinations__item">
+          <div class="destinations__visual">
+            <img src="images/Campione.png" alt="" class="destinations__image">
+          </div>
+          <span class="destinations__badge">Campione</span>
+        </div>
+
+        <div class="destinations__item">
+          <div class="destinations__visual">
+            <img src="images/Cannes.png" alt="" class="destinations__image">
+          </div>
+          <span class="destinations__badge">Cannes</span>
+        </div>
+
+        <div class="destinations__item destinations__item--wide">
+          <div class="destinations__visual">
+            <img src="images/Maryland.png" alt="" class="destinations__image">
+          </div>
+          <span class="destinations__badge">Maryland</span>
+        </div>
+
+        <div class="destinations__item">
+          <div class="destinations__visual">
+            <img src="images/Manchester.png" alt="" class="destinations__image">
+          </div>
+          <span class="destinations__badge">Manchester</span>
+        </div>
+
+        <div class="destinations__item destinations__item--wide">
+          <div class="destinations__visual">
+            <img src="images/Philadelphia.png" alt="" class="destinations__image">
+          </div>
+          <span class="destinations__badge">Philadelphia</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+  <section class="faq-block" id="faq">
+    <div class="faq-block__inner">
+
+      <header class="faq-block__head">
+        <h2 class="faq-block__title">FAQ & Information</h2>
+        <p class="faq-block__subtitle">
+          Key clarifications to help you navigate the platform, event details and general live-tour policies.
+        </p>
+      </header>
+
+      <div class="faq-block__grid">
+
+        <article class="faq-item">
+          <button class="faq-item__toggle">
+            <span class="faq-item__question">What is this live tour?</span>
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__panel">
+            This tour is a structured series of international offline events, known for curated
+            tournament formats, premium venues and large-scale participation.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-item__toggle">
+            <span class="faq-item__question">Is this an official tournament website?</span>
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__panel">
+            No. This platform operates independently and provides informational coverage,
+            destination insights and event summaries.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-item__toggle">
+            <span class="faq-item__question">Can I sign up for tournaments here?</span>
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__panel">
+            Registration is handled exclusively through official event organizers. This website does not
+            process sign-ups or manage participation requests.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-item__toggle">
+            <span class="faq-item__question">How often is event info updated?</span>
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__panel">
+            Schedules and city details are updated regularly throughout the season to reflect new
+            announcements and verified changes.
+          </div>
+        </article>
+
+        <article class="faq-item">
+          <button class="faq-item__toggle">
+            <span class="faq-item__question">Is there an age requirement?</span>
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__panel">
+            This platform and all related event information are intended only for users aged 21+.
+            Individuals under this age must not use the service.
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+
+  <div class="site-footer__grid">
+
+    <div class="site-footer__section site-footer__section--links">
+      <h3 class="site-footer__title">About:</h3>
+      <ul class="site-footer__list">
+        <li><a href="security.html">Security & Integrity</a></li>
+        <li><a href="terms.html">Terms & Conditions</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="rules.html">Tournament Rules</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__section site-footer__section--badges">
+      <div class="site-footer__badge-group">
+        <a href="https://www.nhfournier.es/en/" target="_blank">
+          <img src="./images/link3-1.png" alt="">
+        </a>
+      </div>
+
+      <div class="site-footer__icons">
+        <img src="./images/link2.png" alt="RG Check" />
+        <a href="https://responsiblegambling.org/for-industry/rg-check-accreditation/" target="_blank">
+          <img src="./images/link3.png" alt="Fournier" />
+        </a>
+      </div>
+    </div>
+
+    <div class="site-footer__section site-footer__section--legal">
+      <p class="site-footer__copy">
+        Copyright © 2025, Rational Intellectual Holdings Limited.
+        All rights reserved. Global Poker Tours Limited, Douglas Bay Complex,
+        King Edward Road, Onchan, Isle of Man IM3 1DZ.
+        <a href="https://www.begambleaware.org">www.begambleaware.org</a>
+      </p>
+
+      <p class="site-footer__policies">
+        <a href="cookie.html">Cookie Policy</a> |
+        <a href="#">Privacy Preferences</a>
+      </p>
+    </div>
+
+  </div>
+
+</footer>
+
+
+<div class="consent-bar" id="cookieBanner">
+  <div class="consent-bar__inner">
+
+    <div class="consent-bar__info">
+      <p class="consent-bar__text">
+        We use cookies to improve your browsing experience, analyze traffic, and
+        ensure essential site functionality. By staying on this website, you agree
+        to our use of cookies. <a href="cookie.html">Learn more</a>
+      </p>
+    </div>
+
+    <div class="consent-bar__actions">
+      <button class="consent-btn consent-btn--alt" id="cookieDecline">Essential Only</button>
+      <button class="consent-btn consent-btn--main" id="cookieAccept">Accept All</button>
+    </div>
+
+  </div>
+</div>
+<div class="verify-age" id="ageOverlay">
+  <div class="verify-age__modal">
+
+    <h2 class="verify-age__title">This website is for 21+ users only</h2>
+
+    <p class="verify-age__desc">
+      To continue, please confirm that you are at least 21 years old.
+    </p>
+
+    <div class="verify-age__actions">
+      <button class="verify-btn verify-btn--yes" id="ageConfirm">Yes, I am 21+</button>
+      <button class="verify-btn verify-btn--no" id="ageDecline">No, I am under 21</button>
+    </div>
+
+  </div>
+</div>
+
+
+<script src="main.js"></script>
+</body>
+</html>
